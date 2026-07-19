@@ -1,0 +1,8 @@
+num = [10,20,30,40,50,60]
+print(num[2:5])
+print(num[-3:])
+num[3]=100
+print(num)
+print(len(num))
+print(70 in num)
+print(60 in num)
