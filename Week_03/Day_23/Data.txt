@@ -1,0 +1,4 @@
+Name: khushi
+Age: 18
+Dream: Software engineer
+college: St john's

@@ -1,0 +1,5 @@
+file = open("Week_03/Day_23/Collage.txt","w")
+file.write("DEI Agra\n")
+file.write("BSC Computer Science\n")
+file.write("First year\n")
+file.close()

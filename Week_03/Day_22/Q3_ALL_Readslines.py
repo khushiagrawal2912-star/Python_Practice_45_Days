@@ -1,0 +1,6 @@
+file = open("Week_03/Day_22/fruits.txt","r")
+data = file.readlines()
+print(data)
+print(data[1])
+print(data[-1])
+file.close()

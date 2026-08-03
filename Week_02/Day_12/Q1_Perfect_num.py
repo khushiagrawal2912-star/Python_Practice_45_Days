@@ -9,4 +9,3 @@ def perfect_number(num):
         return "not perfect num"
 result = perfect_number(6)
 print(result)
-
