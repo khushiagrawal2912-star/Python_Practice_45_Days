@@ -11,8 +11,9 @@ class Dog(Animal):
 class Cat(Animal):
     def meow(self):
         print("Cat meows")
-dog = Dog()
-cat = Cat()
+
+dog = Dog()               #inherit
+cat = Cat()               #inherit
 
 dog.eat()
 dog.bark()

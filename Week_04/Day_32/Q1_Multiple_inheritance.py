@@ -12,7 +12,7 @@ class Mother:
 
 class child(Father,Mother):
     pass
-obj = child()
+obj = child()  #inherits
 
 obj.car()
 obj.house()
